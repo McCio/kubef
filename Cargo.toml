@@ -4,7 +4,6 @@ version = "2.2.1"
 edition = "2024"
 license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/marcocondrache/kubef"
 repository = "https://github.com/marcocondrache/kubef"
 categories = ["networking", "k8s", "kubernetes"]
 authors = [
